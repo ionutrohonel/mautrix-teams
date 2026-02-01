@@ -1,0 +1,13 @@
+tenant_id: "6d6be233-1e11-4ef7-b4a8-505f62acd1c8"
+client_id: "389c04d2-1908-4d49-99d6-ad4b7e1d2d0a"
+client_secret: "Ta88Q~Bw2rmGw9S_nRQc9X145GgudrcKas3s0cxW"
+# The default Teams chat or channel id (e.g., 19:...@thread.v2)
+default_chat_id: "19:uni01_u7xvyftfjhvhidwvu6qn76rhpi7qofo32tdg4eu76frprb4mfyda@thread.v2"
+# Usually https://graph.microsoft.com
+graph_base_url: "https://graph.microsoft.com"
+# Poll interval for receiving messages
+poll_interval_seconds: 5
+# The service login MXID used by the bridge to create the portal and send messages
+service_user_mxid: "@teamsbot:localhost"
+# Optional: Matrix users to auto-invite to the created portal
+auto_invite_mxids: ["@phil:localhost"]
